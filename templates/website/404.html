@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Not Found | AuraPrime Bank</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+        }
+        .logo {
+            width: 100px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 72px;
+            color: #ff4757;
+            margin: 10px 0;
+        }
+        p {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .home-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            font-size: 18px;
+            color: white;
+            background: #007bff;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .home-btn:hover {
+            background: #0056b3;
+            transform: scale(1.05);
+        }
+        .error-icon {
+            width: 150px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="/static/login.png" alt="Samanyastra Bank Logo" class="logo">
+        <img src="/static/404_icon.png" alt="404 Error Icon" class="error-icon">
+        <h1>404</h1>
+        <p>Oops! The page you are looking for doesn’t exist.</p>
+        <a href="/" class="home-btn">Go Back Home</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account Created</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f4f4;
+        }
+
+        .box{
+            width:500px;
+            margin:50px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+        h1{
+            color:green;
+            text-align:center;
+        }
+
+        h3{
+            margin:15px 0;
+        }
+
+        a{
+            display:block;
+            text-align:center;
+            background:blue;
+            color:white;
+            padding:12px;
+            text-decoration:none;
+            border-radius:5px;
+            margin-top:20px;
+        }
+
+        a:hover{
+            background:darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Account Created Successfully</h1>
+
+    <h3>Name : {{ first_name }} {{ last_name }}</h3>
+
+    <h3>Account Number : {{ account_number }}</h3>
+
+    <h3>IFSC Code : {{ ifsc_code }}</h3>
+
+    <h3>Temporary Password : {{ password }}</h3>
+
+    <h3>Security PIN : {{ security_pin }}</h3>
+
+    <a href="/bank_login/">Go To Login</a>
+
+</div>
+
+</body>
+</html>
